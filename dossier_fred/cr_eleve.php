@@ -1,6 +1,6 @@
 <?php
 session_start();
-require_once 'bdd_stage.php';
+require_once '_conf.php';
 $id_eleve = $_SESSION['id_eleve'] ?? $_SESSION['id'] ?? 1;
 
 $date_du_jour = date('Y-m-d');

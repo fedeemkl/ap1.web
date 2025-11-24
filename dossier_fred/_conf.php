@@ -1,6 +1,6 @@
 <?php
 $serveurBDD = "localhost";
 $userBDD = "root";
-$mdpBDD = "";
+$mdpBDD = "root";
 $nomBDD = "projet_fede";
 ?>
